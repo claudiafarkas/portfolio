@@ -67,6 +67,7 @@ export const projects: Project[] = [
     rotate: -1.6,
     depth: 0.92,
     delay: 0,
+    image: "/assets/stan_linkup_hackathon.jpg",
   },
   {
     id: "zara",
@@ -133,6 +134,7 @@ export const projects: Project[] = [
     rotate: 1.8,
     depth: 0.4,
     delay: 0.3,
+    image: "/assets/supafridge_hackathon.jpg",
   },
   {
     id: "tensorflow-papers",
@@ -174,6 +176,7 @@ export const projects: Project[] = [
     rotate: -1.4,
     depth: 0.62,
     delay: 1.9,
+    image: "/assets/weekly_signal.png",
   },
   {
     id: "ad-exposure",

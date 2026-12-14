@@ -5,10 +5,18 @@ import Projects from "./components/Projects";
 import Resume from "./components/Resume";
 
 const sections = ["home", "projects", "resume", "contact"] as const;
+type Theme = "light" | "dark";
+
+function initialTheme(): Theme {
+  if (document.documentElement.dataset.theme === "dark") return "dark";
+  if (document.documentElement.dataset.theme === "light") return "light";
+  return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+}
 
 export default function App() {
   const [active, setActive] = useState<(typeof sections)[number]>("home");
   const [scrolled, setScrolled] = useState(false);
+  const [theme, setTheme] = useState<Theme>(initialTheme);
 
   useEffect(() => {
     const nodes = sections
@@ -30,6 +38,11 @@ export default function App() {
     nodes.forEach((node) => observer.observe(node));
     return () => observer.disconnect();
   }, []);
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    localStorage.setItem("theme", theme);
+  }, [theme]);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
@@ -81,6 +94,14 @@ export default function App() {
           CF
         </a>
         <nav aria-label="Sections">
+          <button
+            type="button"
+            className="theme-toggle"
+            aria-pressed={theme === "dark"}
+            onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
+          >
+            {theme === "dark" ? "Light" : "Dark"}
+          </button>
           <a href="#projects" aria-current={active === "projects" ? "true" : undefined}>
             Projects
           </a>
