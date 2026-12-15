@@ -12,10 +12,9 @@ export const profile = {
     "I’m a data analyst and engineer with an M.Sc. in computer science and artificial intelligence. Business intelligence and analytics is the through-line: KPI reporting and SaaS metrics at RBC, Databricks pipelines at BlackBerry, and LLM cost and AI strategy with a CEO. I also study how machine learning research makes it into real software, and I build at hackathons when I want to try a new tool in a weekend.",
   awayTitle: "Away from the desk",
   away: [
-    "Adventurous.",
+    "Adventurous. Always down for a hike or a trip, just tell me when.",
     "Building social capital at networking events across the GTA.",
     "Always looking for a creative solution to the problems that show up in an ordinary day.",
-    "Plant mom. I keep more than ten plants.",
   ],
 };
 

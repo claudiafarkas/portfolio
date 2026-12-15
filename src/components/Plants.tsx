@@ -11,21 +11,3 @@ export function Cloud({ className = "" }: { className?: string }) {
     </span>
   );
 }
-
-export function PottedPlant() {
-  return (
-    <span className="potted" aria-hidden="true">
-      <svg viewBox="0 0 170 230" width="86" height="116">
-        <g className="leaves">
-          <path d="M78 128 C74 78 66 36 80 8 C86 42 88 86 84 128Z" fill="#8a9a6a" />
-          <path d="M96 130 C108 72 124 34 136 10 C122 48 112 92 100 130Z" fill="#a3b184" />
-          <path d="M64 130 C50 78 34 42 24 16 C42 50 56 94 70 130Z" fill="#73845a" />
-          <path d="M86 128 C90 86 98 52 112 28 C100 58 94 92 90 128Z" fill="#93a474" />
-        </g>
-        <path d="M40 128 H130 L118 206 H52 Z" fill="#c46a45" />
-        <path d="M36 122 H134 V134 H36 Z" fill="#a85638" />
-        <ellipse cx="85" cy="128" rx="40" ry="7" fill="#5c4636" />
-      </svg>
-    </span>
-  );
-}

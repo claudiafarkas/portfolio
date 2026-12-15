@@ -1,5 +1,4 @@
 import { profile } from "../data";
-import { PottedPlant } from "./Plants";
 
 export default function Contact() {
   return (
@@ -32,7 +31,6 @@ export default function Contact() {
           <p className="languages">Languages · {profile.languages.join(" · ")}</p>
         </div>
         <div className="offhours">
-          <PottedPlant />
           <h3>{profile.awayTitle}</h3>
           <ul>
             {profile.away.map((point) => (

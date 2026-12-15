@@ -4,12 +4,16 @@ import { Cloud } from "./Plants";
 
 export default function Resume() {
   const [pinned, setPinned] = useState<string | null>(null);
+  const [openAll, setOpenAll] = useState(false);
   const [activeId, setActiveId] = useState(timeline[0]?.id ?? "");
   const items = useRef(new Map<string, HTMLLIElement>());
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setPinned(null);
+      if (event.key === "Escape") {
+        setPinned(null);
+        setOpenAll(false);
+      }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -34,6 +38,14 @@ export default function Resume() {
   return (
     <section id="resume" className="resume">
       <h2>Resume</h2>
+      <button
+        type="button"
+        className="open-all"
+        aria-pressed={openAll}
+        onClick={() => setOpenAll((current) => !current)}
+      >
+        {openAll ? "Close all" : "Open all"}
+      </button>
       <Cloud className="cloud-resume" />
       <div className="timeline drift-layer" data-speed="0.4">
         <span className="year year-top">2026</span>
@@ -41,7 +53,7 @@ export default function Resume() {
         <span className="year year-bottom">2018</span>
         <ol>
           {timeline.map((entry) => {
-            const open = pinned === entry.id;
+            const open = openAll || pinned === entry.id;
             const active = activeId === entry.id;
             return (
               <li
