@@ -4,6 +4,7 @@ import { Cloud } from "./Plants";
 export default function Hero() {
   return (
     <section id="home" className="hero">
+      <Cloud className="cloud-hello" />
       <Cloud />
 
       <p className="monogram">CF</p>

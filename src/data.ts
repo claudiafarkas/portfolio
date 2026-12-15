@@ -9,7 +9,7 @@ export const profile = {
   location: "Toronto, Ontario",
   languages: ["English", "French", "Hungarian"],
   blurb:
-    "I’m a data analyst and engineer with an M.Sc. in computer science and artificial intelligence. Recent work includes Databricks pipelines at BlackBerry, automated reporting at RBC, and LLM cost and AI strategy with a CEO. I also study how machine learning research makes it into real software, and I build at hackathons when I want to try a new tool in a weekend.",
+    "I’m a data analyst and engineer with an M.Sc. in computer science and artificial intelligence. Business intelligence and analytics is the through-line: KPI reporting and SaaS metrics at RBC, Databricks pipelines at BlackBerry, and LLM cost and AI strategy with a CEO. I also study how machine learning research makes it into real software, and I build at hackathons when I want to try a new tool in a weekend.",
   awayTitle: "Away from the desk",
   away: [
     "Adventurous.",
@@ -179,27 +179,6 @@ export const projects: Project[] = [
     image: "/assets/weekly_signal.png",
   },
   {
-    id: "ad-exposure",
-    kind: "project",
-    eyebrow: "Project · Analysis",
-    title: "Ad exposure and conversion",
-    summary: "How e-commerce ad exposure lines up with what happens next.",
-    detail:
-      "A notebook study of ad exposure and the conversion events that move with it, and which of those relationships are strong enough to trust.",
-    links: [
-      {
-        href: "https://github.com/claudiafarkas/ad-exposure-conversion-analysis",
-        label: "GitHub",
-      },
-    ],
-    x: 8,
-    y: 72,
-    width: 310,
-    rotate: -1.2,
-    depth: 0.34,
-    delay: 0.5,
-  },
-  {
     id: "crash-courses",
     kind: "project",
     eyebrow: "Project · Notes",
@@ -334,7 +313,18 @@ export const skillGroups = [
     items: ["SQL", "Python", "Pandas", "Spark", "Airflow", "Databricks", "Delta Lake", "PostgreSQL"],
   },
   {
-    label: "Cloud and analysis",
-    items: ["AWS", "Google Cloud", "Docker", "Terraform", "Tableau", "Forecasting", "KPI design"],
+    label: "Business intelligence",
+    items: [
+      "Dashboards",
+      "KPI design",
+      "Reporting",
+      "Forecasting",
+      "Tableau",
+      "Retention and churn",
+      "AWS",
+      "Google Cloud",
+      "Docker",
+      "Terraform",
+    ],
   },
 ];
